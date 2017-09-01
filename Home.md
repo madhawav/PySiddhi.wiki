@@ -6,7 +6,7 @@ The Siddhi CEP Library is originally written in Java 8.0. PySiddhi is a Python w
 
 The following versions of Siddhi CEP is covered by this Python wrapper.
 - Siddhi CEP 3.1.0 (Released Version) is wrapped by PySiddhi3.
-- Siddhi CEP 4.0.0-M51 (In Development Version) is wrapped by PySiddhi4.
+- Siddhi CEP 4.0.0-M53 (In Development Version) is wrapped by PySiddhi4.
 
 PySiddhi4 includes a REST Client on WSO2 Data Analytics Server 4.0.0-M6.
 
